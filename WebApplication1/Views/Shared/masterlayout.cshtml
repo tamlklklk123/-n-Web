@@ -1,0 +1,245 @@
+﻿<style type="text/css">
+    html {
+        font-size: 14px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    body {
+        background-color: white;
+    }
+    section{
+        border:1px solid black;
+    }
+
+    #container {
+       
+    } 
+    .write1 a{
+        font-size: 20px;
+        color: #808080;
+        margin-right:10px;
+        text-decoration:none; 
+    }
+    .write2 a {
+        font-size: 20px;
+        color: #808080;
+        margin-right: 10px;
+        text-decoration: none;
+    }
+
+    .diachi{
+        color:#808080;
+        margin-right:20px;
+        float:right;
+    }
+    .diachi a{
+        color: #0c0c0c;
+        margin-right: 20px;
+        float: right;
+    }
+
+    header {
+        background-color: #c1b3b3;
+        border: 1px solid black;
+        padding: 2px ;
+        display: flex;
+        justify-content: space-between;
+        align-content: center;
+    }
+
+    .logo img {
+        height: 70px;
+    } 
+    .menu1 {
+        background-color: #ff0000;
+        padding: 10px;
+        text-align: center;
+    }
+
+        .menu1 a {
+            text-decoration: none;
+            color: #ffd800;
+        }
+    .menu2 {
+        background-color: #ff0000;
+        padding: 10px;
+    
+       
+    }
+
+        .menu2 a {
+            text-decoration: none;
+            color: #ffd800;
+            justify-content:space-between;
+            margin-right:50px;
+        }
+
+    nav ul {
+        list-style-type: none;
+        display: flex;
+    }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+            nav ul li a {
+                text-decoration: none;
+                font-weight: bold;
+                color:#808080;
+                font-size:20px;
+            }
+    #search-box {
+        background: white;
+        border-radius: 20px;
+        box-sizing: border-box;
+    }
+    #search-box #search-text
+         {
+          
+        border:none;
+        outline: none;
+        background: none;      
+        font-size:18px;
+        padding:10px 15px;
+        box-sizing:border-box;
+        width:600px;
+    }
+        #search-box #search-btn {
+            box-sizing: border-box;
+            background-color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 40px;
+           
+        }
+    .content-left {
+        flex: 1; /* chia đều chiều rộng */
+        border: 1px solid #ccc;
+        text-align: center;
+        padding: 10px;
+    }
+    .sidebar-left {
+        border: 2px solid black;
+        width: 150px;
+        height: 1000px;
+        float: left;
+    }
+    .center {
+        width: 60%;
+        padding: 0;
+        background-color: white;
+        border: none;
+    }
+    .left {
+        width: 20%;
+        background-color: #e6e6e6;
+        /*border-right: 1px solid black;*/
+        padding: 10px;
+    }
+
+        .left h3 {
+            background-color: #999;
+            padding: 8px;
+            margin: 0;
+        }
+
+        .left a {
+            background: #aaa8a8;
+            display: block;
+            padding: 8px;
+            text-decoration: none;
+            color: #000;
+            border-bottom: 1px solid #ccc;
+        }
+
+            .left a:hover {
+                background-color: #ddd;
+                color: orange;
+            }
+
+
+</style>
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+
+</head>
+<body>
+    
+        <div class="menu1"><a href="~/Views/Home/test.cshtml">FREE SHIP CHO ĐƠN HÀNG TỪ SẢN PHẨM</a></div>
+        <header>
+
+            <div class="logo">
+                <img src="~/img/hinh 5.jpg" />
+                <h2 style="font-size:20px">Đẹp&Ngầu</h2>
+            </div>
+            <div>
+                <br />
+                <form action="" id="search-box" style="min-height:10px">
+                    <input type="text" id="search-text" placeholder="Bạn muốn tìm gì?" />
+                    <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+
+                <div class="write1 a">
+                    <a href="~/Views/Home/test.cshtml">TokyoGhoul</a>
+
+                    <a href="~/Views/Home/test.cshtml">Onepiece</a>
+                    <a href="~/Views/Home/test.cshtml">Naruto</a>
+                    <a href="~/Views/Home/test.cshtml">Hanabi</a>
+                    <a href="~/Views/Home/test.cshtml">Dragonball</a>
+                    <a href="~/Views/Home/test.cshtml">Yuigioh</a>
+                </div>
+            </div>
+            <div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a style="color:blue" href="~/Views/Home/test.cshtml"><i class="fas fa-home"></i>Trang chủ</a>
+                    <li><a href="~/Views/Home/test.cshtml"><i class="fab fa-bitcoin"></i>DanVip</a>
+                    <li><a href="~/Views/Home/test.cshtml"><i class="fas fa-user"></i>Tài khoản</a>
+                    <li"><a style="color:blue" href="~/Views/Home/test.cshtml">|<i class="fas fa-shopping-cart"></i></a>
+                </ul>
+                <div class="diachi a">
+                    <i class="fas fa-map-marker-alt"></i>  Giao đến:<a href="~/Views/Home/test.cshtml">Phường Bến Nghé, Quận 1, Hồ Chí Minh</a>
+                </div>
+
+            </nav>
+         
+        </header>
+        <div class="menu2">
+            <a style="font-size:20px;margin-right:20px">Cam kết</a>
+            <a href="~/Views/Home/test.cshtml"><i class="fa-solid fa-circle-check"></i>  100% hàng thật  |</a>
+            <a href="~/Views/Home/test.cshtml"><i class="fa-solid fa-truck"></i>  FreeShip mọi đơn  |</a>
+            <a href="~/Views/Home/test.cshtml"><i class="fa-solid fa-repeat"></i>  Hoàn 200% nếu hàng giả  |</a>
+            <a href="~/Views/Home/test.cshtml"><i class="fa-solid fa-box"></i>  30 ngày đổi trả   |</a>
+            <a href="~/Views/Home/test.cshtml"><i class="fa-solid fa-truck-fast"></i>  Giaonhanh 2h  |</a>           
+            <a href="~/Views/Home/test.cshtml"><i class="fa-solid fa-tag"></i>  Giá siêu rẻ</a>
+        </div>
+        
+        <section style="min-height:400px;display:flex">         
+            <div class="left">
+                <h3>Các ngành đào tạo</h3>
+                <a href="cntt.html" target="mainFrame">Công nghệ thông tin</a>
+                <a href="ngoaingu.html" target="mainFrame">Ngoại Ngữ</a>
+                <a href="qtkd.html" target="mainFrame">Quản trị kinh doanh</a>
+                <a href="qhqt.html" target="mainFrame">Quan hệ quốc tế</a>
+                <a href="dongphuong.html" target="mainFrame">Đông phương</a>
+                <a href="dulich.html" target="mainFrame">Du lịch - Khách sạn</a>
+            </div>
+            <div class="center">
+                <iframe src="trangchu.html" name="mainFrame"></iframe>
+            </div>
+
+        </section>
+        @RenderBody()
+        <footer>footer</footer>
+    
+</body>
+</html>
